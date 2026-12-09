@@ -42,6 +42,15 @@
     <li>
         <a href="refs.php">References</a>
     </li>
+
+    <li>
+        <a href="API/internal/index.html">LAME internals reference</a> - the
+        generated documentation of the internal structures and functions, for
+        working on the encoder itself. Not an API: nothing in it is stable,
+        and anything there may change between releases. For writing a program
+        against LAME, use the <a href="API/public/index.html">libmp3lame API
+        reference</a> instead.
+    </li>
 </ul>
 
 <h3>LAME internal features :</h3>
